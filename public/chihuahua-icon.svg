@@ -1,0 +1,16 @@
+<svg width="144" height="144" viewBox="0 0 144 144" xmlns="http://www.w3.org/2000/svg">
+  <rect width="144" height="144" fill="#E8F5E8"/>
+  <!-- 简单的吉娃娃轮廓 -->
+  <circle cx="72" cy="60" r="30" fill="white" stroke="#ccc" stroke-width="2"/> <!-- 头 -->
+  <ellipse cx="72" cy="105" rx="25" ry="20" fill="white" stroke="#ccc" stroke-width="2"/> <!-- 身体 -->
+  <!-- 耳朵 -->
+  <path d="M55,45 L50,25 L65,35 Z" fill="white" stroke="#ccc" stroke-width="2"/> <!-- 左耳 -->
+  <path d="M89,45 L94,25 L79,35 Z" fill="white" stroke="#ccc" stroke-width="2"/> <!-- 右耳 -->
+  <!-- 眼睛 -->
+  <circle cx="60" cy="55" r="4" fill="#333"/> <!-- 左眼 -->
+  <circle cx="84" cy="55" r="4" fill="#333"/> <!-- 右眼 -->
+  <!-- 鼻子 -->
+  <circle cx="72" cy="65" r="3" fill="#333"/> <!-- 鼻子 -->
+  <!-- 嘴巴 -->
+  <path d="M65,70 Q72,75 79,70" stroke="#333" stroke-width="2" fill="none"/> <!-- 微笑 -->
+</svg>
